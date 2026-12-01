@@ -1,0 +1,564 @@
+//
+// confirm //
+//
+// confirm: plain affirmation
+{"text": "Sure.", "labels": ["confirm"]}
+{"text": "Of course.", "labels": ["confirm"]}
+{"text": "Affirmative.", "labels": ["confirm"]}
+{"text": "Absolutely, yes", "labels": ["confirm"]}
+{"text": "Right.", "labels": ["confirm"]}
+// confirm: agreement with summary
+{"text": "That all looks good to me.", "labels": ["confirm"]}
+{"text": "The details are accurate.", "labels": ["confirm"]}
+{"text": "No changes needed, that is fine!", "labels": ["confirm"]}
+{"text": "Yes, all of that is right!", "labels": ["confirm"]}
+{"text": "This matches what i want", "labels": ["confirm"]}
+{"text": "That works for me", "labels": ["confirm"]}
+// confirm: authorising the booking
+{"text": "Please proceed with the booking.", "labels": ["confirm"]}
+{"text": "Go for it.", "labels": ["confirm"]}
+{"text": "You can save that!", "labels": ["confirm"]}
+{"text": "Yes, make the reservation!", "labels": ["confirm"]}
+{"text": "Book it, please", "labels": ["confirm"]}
+{"text": "I confirm the booking request", "labels": ["confirm"]}
+{"text": "Okay, submit it.", "labels": ["confirm"]}
+// confirm: approving a proposed change
+{"text": "Yes, change it to that.", "labels": ["confirm"]}
+{"text": "Yes, use the new value.", "labels": ["confirm"]}
+{"text": "Go ahead and replace it", "labels": ["confirm"]}
+{"text": "Yes, update it.", "labels": ["confirm"]}
+// confirm: informal and empathic
+{"text": "Yeah, sounds right.", "labels": ["confirm"]}
+{"text": "Perfect, thanks!", "labels": ["confirm"]}
+{"text": "Great let's do it.", "labels": ["confirm"]}
+{"text": "Alright, that is correct", "labels": ["confirm"]}
+//
+// deny //
+//
+// deny: plain negation
+{"text": "No", "labels": ["deny"]}
+{"text": "Denied", "labels": ["deny"]}
+{"text": "Absolutely not!", "labels": ["deny"]}
+{"text": "Nah", "labels": ["deny"]}
+{"text": "Negative", "labels": ["deny"]}
+{"text": "No way.", "labels": ["deny"]}
+{"text": "Not at all!", "labels": ["deny"]}
+{"text": "Definitely not", "labels": ["deny"]}
+// deny: rejecting the summary
+{"text": "That is not correct.", "labels": ["deny"]}
+{"text": "The details are wrong.", "labels": ["deny"]}
+{"text": "This does not match my request", "labels": ["deny"]}
+{"text": "That doesn't look right!", "labels": ["deny"]}
+{"text": "This summary is incorrect!", "labels": ["deny"]}
+{"text": "Something is off here.", "labels": ["deny"]}
+{"text": "Those details are not accurate", "labels": ["deny"]}
+// deny: refusing the action
+{"text": "Do not book it.", "labels": ["deny"]}
+{"text": "Please don't proceed.", "labels": ["deny"]}
+{"text": "Don't make the reservation.", "labels": ["deny"]}
+{"text": "Do not store that.", "labels": ["deny"]}
+{"text": "Hold on, do not submit that!", "labels": ["deny"]}
+// deny: refusing the proposed change
+{"text": "Don't save that", "labels": ["deny"]}
+{"text": "That is wrong.", "labels": ["deny"]}
+{"text": "No, keep the old value.", "labels": ["deny"]}
+{"text": "No, don't change it.", "labels": ["deny"]}
+{"text": "Leave it as it was!", "labels": ["deny"]}
+{"text": "Don't replace it!", "labels": ["deny"]}
+{"text": "No, keep what I said before!", "labels": ["deny"]}
+// deny: informal
+{"text": "Nope, not right", "labels": ["deny"]}
+{"text": "Uh, no!", "labels": ["deny"]}
+{"text": "Not quite right", "labels": ["deny"]}
+//
+// supply guest name
+//
+{"text": "My name is Paul Hinrichs.", "labels": ["supply_guest_name"]}
+{"text": "Hello, my name is Peter Pan.", "labels": ["supply_guest_name"]}
+{"text": "I am Hanna.", "labels": ["supply_guest_name"]}
+{"text": "The reservation is for Lisa", "labels": ["supply_guest_name"]}
+{"text": "Good evening, I am Stefan Keller", "labels": ["supply_guest_name"]}
+{"text": "This is Nadine Hartmann speaking.", "labels": ["supply_guest_name"]}
+{"text": "I go by Felix Neumann.", "labels": ["supply_guest_name"]}
+{"text": "The booking should be in the name of Claudia Zimmer.", "labels": ["supply_guest_name"]}
+{"text": "Please write it under Martin Albrecht.", "labels": ["supply_guest_name"]}
+{"text": "Reserve it for Ingrid Lindqvist.", "labels": ["supply_guest_name"]}
+{"text": "Guest: Tobias Engel.", "labels": ["supply_guest_name"]}
+{"text": "Anna-Lena Koch.", "labels": ["supply_guest_name"]}
+{"text": "Ludwig van der Berg.", "labels": ["supply_guest_name"]}
+{"text": "Marie-Claire Dubois, that's me.", "labels": ["supply_guest_name"]}
+{"text": "My last name is Okafor, first name Chidi.", "labels": ["supply_guest_name"]}
+{"text": "Mehmet Demir is the name.", "labels": ["supply_guest_name"]}
+{"text": "You can put Hiroshi Tanaka.", "labels": ["supply_guest_name"]}
+{"text": "I'm booking as Sarah Whitfield.", "labels": ["supply_guest_name"]}
+{"text": "Hi, Daniel here Daniel Fuchs.", "labels": ["supply_guest_name"]}
+{"text": "My full name is Katarina Novak.", "labels": ["supply_guest_name"]}
+{"text": "It is Ahmed Hassan", "labels": ["supply_guest_name"]}
+{"text": "Name on the reservation: Ruth Ziegler", "labels": ["supply_guest_name"]}
+{"text": "Use the name Benedikt Sauer", "labels": ["supply_guest_name"]}
+{"text": "I'm called Lotte", "labels": ["supply_guest_name"]}
+{"text": "The guest is Wolfgang Pfeiffer", "labels": ["supply_guest_name"]}
+{"text": "Elena Rossi, please.", "labels": ["supply_guest_name"]}
+{"text": "My name's Jonas", "labels": ["supply_guest_name"]}
+{"text": "Oh, sorry, it is Pia Lorenz.", "labels": ["supply_guest_name"]}
+{"text": "Under the name Henrik Strand.", "labels": ["supply_guest_name"]}
+{"text": "you can call me Yusuf Aydin.", "labels": ["supply_guest_name"]}
+//
+// supply arrival date
+//
+{"text": "We would like to arrive on 03.01.2027.", "labels": ["supply_arrival_date"]}
+{"text": "I will be arriving 01.01.2027.", "labels": ["supply_arrival_date"]}
+{"text": "Out stay begins on 15.12.2026", "labels": ["supply_arrival_date"]}
+{"text": "Could you note 23.12.2026 as the day we arrive?", "labels": ["supply_arrival_date"]}
+{"text": "Check-in would be on 02.03.2027 for us", "labels": ["supply_arrival_date"]}
+{"text": "We get to the hotel on 17.05.2027", "labels": ["supply_arrival_date"]}
+{"text": "On 08.07.2027 we are coming to you.", "labels": ["supply_arrival_date"]}
+{"text": "The arrival is planned for 30.01.2027.", "labels": ["supply_arrival_date"]}
+{"text": "Put me down for arrival on 14.02.2027", "labels": ["supply_arrival_date"]}
+{"text": "I'd like to check in on 05.04.2027", "labels": ["supply_arrival_date"]}
+{"text": "My arrival date is 19.06.2027", "labels": ["supply_arrival_date"]}
+{"text": "We plan to be there from 11.09.2027 onwards.", "labels": ["supply_arrival_date"]}
+{"text": "Reaching the hotel on the 26.12.2026 is the plan.", "labels": ["supply_arrival_date"]}
+{"text": "Arriving 31.03.2027.", "labels": ["supply_arrival_date"]}
+{"text": "Please start the reservation on 22.02.2027.", "labels": ["supply_arrival_date"]}
+{"text": "Hello, we would arrive a bit later in the year, on 09.09.2027.", "labels": ["supply_arrival_date"]}
+{"text": "The first day of our visit is 06.03.2027.", "labels": ["supply_arrival_date"]}
+{"text": "We will be in town from 16.11.2027.", "labels": ["supply_arrival_date"]}
+{"text": "Could you reserve the room beginning 24.01.2027.", "labels": ["supply_arrival_date"]}
+{"text": "I expect to reach you on 28.05.2027.", "labels": ["supply_arrival_date"]}
+{"text": "Arrival day: 13.04.2027", "labels": ["supply_arrival_date"]}
+{"text": "We're planning to show up on 07.08.2027.", "labels": ["supply_arrival_date"]}
+{"text": "Our check-in date is 29.10.2027.", "labels": ["supply_arrival_date"]}
+{"text": "Let's say we arrive on 10.03.2027", "labels": ["supply_arrival_date"]}
+{"text": "The earliest I can come is 21.02.2027", "labels": ["supply_arrival_date"]}
+{"text": "I would like to get to the hotel on 03.12.2026.", "labels": ["supply_arrival_date"]}
+{"text": "Please enter 17.08.2027 as my date of arrival.", "labels": ["supply_arrival_date"]}
+{"text": "Coming to you on 27.06.2027", "labels": ["supply_arrival_date"]}
+{"text": "We begin our holiday at your hotel on 15.07.2027.", "labels": ["supply_arrival_date"]}
+{"text": "My partner and I arrive on 12.09.2027.", "labels": ["supply_arrival_date"]}
+//
+// supply departure date
+//
+{"text": "I will be leaving on the 29.12.2026.", "labels": ["supply_departure_date"]}
+{"text": "We will depart 04.02.2027.", "labels": ["supply_departure_date"]}
+{"text": "We'll head back home on 11.04.2027.", "labels": ["supply_departure_date"]}
+{"text": "Departure is planned for 13.06.2027.", "labels": ["supply_departure_date"]}
+{"text": "Please plan our checkout for 20.02.2027.", "labels": ["supply_departure_date"]}
+{"text": "The last day of our stay is 08.09.2027.", "labels": ["supply_departure_date"]}
+{"text": "We have to leave on 15.03.2027 because of our flight", "labels": ["supply_departure_date"]}
+{"text": "Please set the departure to 26.04.2027", "labels": ["supply_departure_date"]}
+{"text": "Departing on the 02.08.2027", "labels": ["supply_departure_date"]}
+{"text": "Our departure day falls on 30.06.2027", "labels": ["supply_departure_date"]}
+{"text": "I will be leaving again on 23.05.2027", "labels": ["supply_departure_date"]}
+{"text": "Our stay finishes on 14.01.2027", "labels": ["supply_departure_date"]}
+{"text": "Could you note 05.09.2027 as my departure?", "labels": ["supply_departure_date"]}
+{"text": "We vacate the room on 17.02.2027.", "labels": ["supply_departure_date"]}
+{"text": "Heading out on 07.10.2027.", "labels": ["supply_departure_date"]}
+{"text": "Write 28.03.2027 as the day I depart.", "labels": ["supply_departure_date"]}
+{"text": "We are going back on 12.08.2027, in the morning", "labels": ["supply_departure_date"]}
+{"text": "The trip ends for us 31.07.2027.", "labels": ["supply_departure_date"]}
+{"text": "I'd like the departure on 01.11.2027, please", "labels": ["supply_departure_date"]}
+{"text": "Our last morning at the hotel is 22.06.2027.", "labels": ["supply_departure_date"]}
+{"text": "We are going to move on from your hotel on 09.04.2027.", "labels": ["supply_departure_date"]}
+{"text": "We would check out on 25.05.2027 around noon", "labels": ["supply_departure_date"]}
+{"text": "I'm going home on 16.09.2027", "labels": ["supply_departure_date"]}
+{"text": "Our visit will come to an end on 03.03.2027", "labels": ["supply_departure_date"]}
+{"text": "Departure date: 18.01.2027", "labels": ["supply_departure_date"]}
+{"text": "We say goodbye on 10.07.2027", "labels": ["supply_departure_date"]}
+{"text": "I plan to depart on 21.04.2027", "labels": ["supply_departure_date"]}
+{"text": "The day we leave is 06.12.2027", "labels": ["supply_departure_date"]}
+{"text": "Booking should end on 14.10.2027", "labels": ["supply_departure_date"]}
+{"text": "Our return trip starts on 04.11.2027", "labels": ["supply_departure_date"]}
+//
+// supply guest count
+//
+{"text": "We are 3 guests.", "labels": ["supply_guest_count"]}
+{"text": "We will stay with four people", "labels": ["supply_guest_count"]}
+{"text": "I want to book for one!", "labels": ["supply_guest_count"]}
+{"text": "The group consists of four guests", "labels": ["supply_guest_count"]}
+{"text": "There will be two persons staying.", "labels": ["supply_guest_count"]}
+{"text": "We are a family of three.", "labels": ["supply_guest_count"]}
+{"text": "Two people, me and my wife.", "labels": ["supply_guest_count"]}
+{"text": "Me and my brother, so two.", "labels": ["supply_guest_count"]}
+{"text": "For two, please.", "labels": ["supply_guest_count"]}
+{"text": "Number of guests: 3!", "labels": ["supply_guest_count"]}
+{"text": "5 guests.", "labels": ["supply_guest_count"]}
+{"text": "Four of us are coming.", "labels": ["supply_guest_count"]}
+{"text": "Please reserve for three people.", "labels": ["supply_guest_count"]}
+{"text": "We would be a group of two adults.", "labels": ["supply_guest_count"]}
+{"text": "Only one person.", "labels": ["supply_guest_count"]}
+{"text": "The guest count is two.", "labels": ["supply_guest_count"]}
+{"text": "Seven guests will join", "labels": ["supply_guest_count"]}
+{"text": "It will be just the two of us", "labels": ["supply_guest_count"]}
+{"text": "Count us as three.", "labels": ["supply_guest_count"]}
+{"text": "Our party is four people strong.", "labels": ["supply_guest_count"]}
+{"text": "We need space for 2 persons", "labels": ["supply_guest_count"]}
+{"text": "Four adults will stay overnight", "labels": ["supply_guest_count"]}
+{"text": "One guest only.", "labels": ["supply_guest_count"]}
+{"text": "We will number three in total", "labels": ["supply_guest_count"]}
+{"text": "I'm booking for four people.", "labels": ["supply_guest_count"]}
+{"text": "Our group has five members", "labels": ["supply_guest_count"]}
+{"text": "Two guests, that's all.", "labels": ["supply_guest_count"]}
+{"text": "We come as a couple, so two guests", "labels": ["supply_guest_count"]}
+{"text": "Make if four people!", "labels": ["supply_guest_count"]}
+{"text": "Total number of people: six.", "labels": ["supply_guest_count"]}
+//
+// supply suite category
+//
+{"text": "I want to book the standard suite", "labels": ["supply_suite_category"]}
+{"text": "I want to book the honeymoon suite", "labels": ["supply_suite_category"]}
+{"text": "I want to book the family suite", "labels": ["supply_suite_category"]}
+{"text": "Please reserve the standard suite for me.", "labels": ["supply_suite_category"]}
+{"text": "Please reserve the family suite for me.", "labels": ["supply_suite_category"]}
+{"text": "Please reserve the honeymoon suite for me.", "labels": ["supply_suite_category"]}
+{"text": "Standard suite, thanks.", "labels": ["supply_suite_category"]}
+{"text": "The standard category is enough for us.", "labels": ["supply_suite_category"]}
+{"text": "A standard suite would be fine.", "labels": ["supply_suite_category"]}
+{"text": "Book me into the standard suite", "labels": ["supply_suite_category"]}
+{"text": "Standard, please", "labels": ["supply_suite_category"]}
+{"text": "Let's pick the standard suite!", "labels": ["supply_suite_category"]}
+{"text": "We decide on the standard category.", "labels": ["supply_suite_category"]}
+{"text": "I'll go with the standard option.", "labels": ["supply_suite_category"]}
+{"text": "We need the family suite", "labels": ["supply_suite_category"]}
+{"text": "Family suite", "labels": ["supply_suite_category"]}
+{"text": "I'd go for the family suite!", "labels": ["supply_suite_category"]}
+{"text": "Put us in the family suite, please.", "labels": ["supply_suite_category"]}
+{"text": "The family category, because of the kids", "labels": ["supply_suite_category"]}
+{"text": "Our choice is the family suite", "labels": ["supply_suite_category"]}
+{"text": "Could we get the family one?", "labels": ["supply_suite_category"]}
+{"text": "Family suite for us, please.", "labels": ["supply_suite_category"]}
+{"text": "We're celebrating, so the honeymoon suite", "labels": ["supply_suite_category"]}
+{"text": "Honeymoon suite, please.", "labels": ["supply_suite_category"]}
+{"text": "I'd like to book the honeymoon category.", "labels": ["supply_suite_category"]}
+{"text": "Let's take the honeymoon suite!", "labels": ["supply_suite_category"]}
+{"text": "Reserve the honeymoon suite for us.", "labels": ["supply_suite_category"]}
+{"text": "The honeymoon one with the king-size bed.", "labels": ["supply_suite_category"]}
+{"text": "We choose the honeymoon suite.", "labels": ["supply_suite_category"]}
+{"text": "Honeymoon suite, that's our pick!", "labels": ["supply_suite_category"]}
+//
+// request information guest name
+//
+{"text": "Why do you need to know the guest name?", "labels": ["request_information_guest_name"]}
+{"text": "What about the guest name?", "labels": ["request_information_guest_name"]}
+{"text": "How is the guest name saved", "labels": ["request_information_guest_name"]}
+{"text": "How do you process the guest name", "labels": ["request_information_guest_name"]}
+{"text": "Whose name goes on the reservation?", "labels": ["request_information_guest_name"]}
+{"text": "Can I use a nickname?", "labels": ["request_information_guest_name"]}
+{"text": "Is a first name alone accepted?", "labels": ["request_information_guest_name"]}
+{"text": "Are numbers or symbols allowed in a name?", "labels": ["request_information_guest_name"]}
+{"text": "Can the name contain accents or hyphens?", "labels": ["request_information_guest_name"]}
+{"text": "Is there a minimum length for the name?", "labels": ["request_information_guest_name"]}
+{"text": "What happens to my name afterwards?", "labels": ["request_information_guest_name"]}
+{"text": "Do you delete my name after the chat?", "labels": ["request_information_guest_name"]}
+{"text": "For what purpose is the name collected?", "labels": ["request_information_guest_name"]}
+{"text": "Does it have to be my own name?", "labels": ["request_information_guest_name"]}
+{"text": "Can I book for someone else and give their name?", "labels": ["request_information_guest_name"]}
+{"text": "Is the name spelled exactly as I type it?", "labels": ["request_information_guest_name"]}
+{"text": "Should I write the name in capital letters", "labels": ["request_information_guest_name"]}
+{"text": "Should the name include a title like Dr.", "labels": ["request_information_guest_name"]}
+{"text": "May I enter two names.", "labels": ["request_information_guest_name"]}
+{"text": "How should the name be written", "labels": ["request_information_guest_name"]}
+{"text": "What counts as a valid name", "labels": ["request_information_guest_name"]}
+{"text": "Is it okay to give only a last name?", "labels": ["request_information_guest_name"]}
+{"text": "Can I change the name later?", "labels": ["request_information_guest_name"]}
+{"text": "Which information about the name do you need?", "labels": ["request_information_guest_name"]}
+{"text": "Does the name have to be real one?", "labels": ["request_information_guest_name"]}
+{"text": "Do I have to enter a name first?", "labels": ["request_information_guest_name"]}
+{"text": "In which order should I write first and last name?", "labels": ["request_information_guest_name"]}
+{"text": "Is the name required for every booking?", "labels": ["request_information_guest_name"]}
+{"text": "Tell me how the guest name is used.", "labels": ["request_information_guest_name"]}
+{"text": "Do I need to say who the guest is", "labels": ["request_information_guest_name"]}
+// request information arrival date
+{"text": "How is the arrival date required?", "labels": ["request_information_arrival_date"]}
+{"text": "What is the first possible arrival date?", "labels": ["request_information_arrival_date"]}
+{"text": "When can i arrive?", "labels": ["request_information_arrival_date"]}
+{"text": "From which day onwards is arriving possible?", "labels": ["request_information_arrival_date"]}
+{"text": "Does the arrival have to be in the future?", "labels": ["request_information_arrival_date"]}
+{"text": "Is the same-day arrival allowed?", "labels": ["request_information_arrival_date"]}
+{"text": "What date notation do you want for my check-in?", "labels": ["request_information_arrival_date"]}
+{"text": "Is there a latest possible arrival date?", "labels": ["request_information_arrival_date"]}
+{"text": "May I arrive on a weekend?", "labels": ["request_information_arrival_date"]}
+{"text": "How should the check-in day be typed?", "labels": ["request_information_arrival_date"]}
+{"text": "How many months ahead can I choose the arrival?", "labels": ["request_information_arrival_date"]}
+{"text": "Why do you need the check-in date?", "labels": ["request_information_arrival_date"]}
+{"text": "Which dates are accepted for the arrival?", "labels": ["request_information_arrival_date"]}
+{"text": "Must I give the arrival as day, month and year?", "labels": ["request_information_arrival_date"]}
+{"text": "What happens if I enter an arrival date has passed?", "labels": ["request_information_arrival_date"]}
+{"text": "Can I arrive any day of the week?", "labels": ["request_information_arrival_date"]}
+{"text": "What are the rules for the arrival day?", "labels": ["request_information_arrival_date"]}
+{"text": "Do I need to write dots between the numbers for the arrival?", "labels": ["request_information_arrival_date"]}
+{"text": "Is a check-in date mandatory?", "labels": ["request_information_arrival_date"]}
+{"text": "How is the arrival date validated?", "labels": ["request_information_arrival_date"]}
+{"text": "Can the arrival be changed after I entered it?", "labels": ["request_information_arrival_date"]}
+{"text": "Do you accept an arrival date in a different format?", "labels": ["request_information_arrival_date"]}
+// request information departure date
+{"text": "How is the departure date required?", "labels": ["request_information_departure_date"]}
+{"text": "What is the first possible departure date", "labels": ["request_information_departure_date"]}
+{"text": "When can i leave?", "labels": ["request_information_departure_date"]}
+{"text": "From which day onwards can I check out?", "labels": ["request_information_departure_date"]}
+{"text": "Can I leave on the same day I arrive?", "labels": ["request_information_departure_date"]}
+{"text": "What date format is needed for the check-out?", "labels": ["request_information_departure_date"]}
+{"text": "Is there an earliest possible check-out date?", "labels": ["request_information_departure_date"]}
+{"text": "Which departure dates are accepted?", "labels": ["request_information_departure_date"]}
+{"text": "Why do you need the departure date?", "labels": ["request_information_departure_date"]}
+{"text": "Is the check-out date mandatory?", "labels": ["request_information_departure_date"]}
+{"text": "How should the day of departure be written?", "labels": ["request_information_departure_date"]}
+{"text": "Can the departure be before the arrival?", "labels": ["request_information_departure_date"]}
+{"text": "What are the rules for the departure date", "labels": ["request_information_departure_date"]}
+{"text": "What counts as a valid departure date", "labels": ["request_information_departure_date"]}
+{"text": "How do I enter the check-out day", "labels": ["request_information_departure_date"]}
+{"text": "Can I change the departure date later", "labels": ["request_information_departure_date"]}
+{"text": "Do I give the departure as a day, month and year?", "labels": ["request_information_departure_date"]}
+{"text": "Is a departure in the past possible?", "labels": ["request_information_departure_date"]}
+{"text": "How far in the future can I set the departure?", "labels": ["request_information_departure_date"]}
+{"text": "Does the departure date need dots between the numbers?", "labels": ["request_information_departure_date"]}
+{"text": "Which day is the earliest I can go home?", "labels": ["request_information_departure_date"]}
+{"text": "Do you check whether my departure fits my arrival?", "labels": ["request_information_departure_date"]}
+{"text": "What happens if my departure comes before my arrival?", "labels": ["request_information_departure_date"]}
+{"text": "Is leaving on the day after my arrival allowed?", "labels": ["request_information_departure_date"]}
+{"text": "How is the departure date validated?", "labels": ["request_information_departure_date"]}
+{"text": "Do I need to tell you when i leave", "labels": ["request_information_departure_date"]}
+{"text": "Can I leave on any weekday?", "labels": ["request_information_departure_date"]}
+{"text": "What do you need to know about my departure?", "labels": ["request_information_departure_date"]}
+{"text": "Please explain the departure date requirements.", "labels": ["request_information_departure_date"]}
+{"text": "Is the departure date entered the same way as the arrival date?", "labels": ["request_information_departure_date"]}
+// request information guest count
+{"text": "How many guests can i bring with me?", "labels": ["request_information_guest_count"]}
+{"text": "How many guests can you accommodate", "labels": ["request_information_guest_count"]}
+{"text": "What do you need to know for the guest count?", "labels": ["request_information_guest_count"]}
+{"text": "Is it enough to give a single number for the guests?", "labels": ["request_information_guest_count"]}
+{"text": "Do I list each guest or only the total?", "labels": ["request_information_guest_count"]}
+{"text": "Do I count only people who stay overnight?", "labels": ["request_information_guest_count"]}
+{"text": "May I give an approximate number of guests?", "labels": ["request_information_guest_count"]}
+{"text": "What if I am not sure about the number of guests yet?", "labels": ["request_information_guest_count"]}
+{"text": "Can I book for a very large group?", "labels": ["request_information_guest_count"]}
+{"text": "How do I tell you the number of guests?", "labels": ["request_information_guest_count"]}
+{"text": "Are babies counted as guests?", "labels": ["request_information_guest_count"]}
+{"text": "Should I include myself in the guest count?", "labels": ["request_information_guest_count"]}
+{"text": "Is it possible to bring a larger group?", "labels": ["request_information_guest_count"]}
+{"text": "Why do you need the number of persons?", "labels": ["request_information_guest_count"]}
+{"text": "Which numbers are valid for the guest count?", "labels": ["request_information_guest_count"]}
+{"text": "Can I write the number as a word", "labels": ["request_information_guest_count"]}
+{"text": "Is one guest enough", "labels": ["request_information_guest_count"]}
+{"text": "What is the biggest group you can take", "labels": ["request_information_guest_count"]}
+{"text": "Can I enter the guests as digits", "labels": ["request_information_guest_count"]}
+{"text": "Is it allowed to be a single traveller", "labels": ["request_information_guest_count"]}
+{"text": "Do you limit the number of guests per booking?", "labels": ["request_information_guest_count"]}
+{"text": "How many adults and children are allowed?", "labels": ["request_information_guest_count"]}
+{"text": "Must I give an exact number of guests?", "labels": ["request_information_guest_count"]}
+{"text": "What happens if I enter zero guests?", "labels": ["request_information_guest_count"]}
+{"text": "Can I change the number of guests afterwards?", "labels": ["request_information_guest_count"]}
+{"text": "How many of us can sleep in one suite?", "labels": ["request_information_guest_count"]}
+{"text": "Tell me the allowed guest numbers.", "labels": ["request_information_guest_count"]}
+{"text": "Is there an upper limit of people?", "labels": ["request_information_guest_count"]}
+// request informatino suite category
+{"text": "What suites do you offer?", "labels": ["request_information_suite_category"]}
+{"text": "How many suite categories do you offer?", "labels": ["request_information_suite_category"]}
+{"text": "How many suite categories are there", "labels": ["request_information_suite_category"]}
+{"text": "What suites can i reserve", "labels": ["request_information_suite_category"]}
+{"text": "How many people can stay in the family suite", "labels": ["request_information_suite_category"]}
+{"text": "What is the capacity of the standard suite?", "labels": ["request_information_suite_category"]}
+{"text": "Up to how many guests can one suite hold?", "labels": ["request_information_suite_category"]}
+{"text": "What if we are more people than the suite allows?", "labels": ["request_information_suite_category"]}
+{"text": "How many persons fit into the honeymoon suite?", "labels": ["request_information_suite_category"]}
+{"text": "Which guest numbers does each suite accept?", "labels": ["request_information_suite_category"]}
+{"text": "Can you list all suite options?", "labels": ["request_information_suite_category"]}
+{"text": "How much does the family suite cost?", "labels": ["request_information_suite_category"]}
+{"text": "What is the cheapest suite?", "labels": ["request_information_suite_category"]}
+{"text": "Which suite has a king-size bed?", "labels": ["request_information_suite_category"]}
+{"text": "Is there a rain shower in any of the suites?", "labels": ["request_information_suite_category"]}
+{"text": "What is special about the honeymoon suite?", "labels": ["request_information_suite_category"]}
+{"text": "What is the standard suite like", "labels": ["request_information_suite_category"]}
+{"text": "Describe the family suite to me", "labels": ["request_information_suite_category"]}
+{"text": "How do the suites differ in price", "labels": ["request_information_suite_category"]}
+{"text": "Which suite do you recommend for a couple?", "labels": ["request_information_suite_category"]}
+{"text": "Which suite is best for a family?", "labels": ["request_information_suite_category"]}
+{"text": "How expensive is the standard suite per night", "labels": ["request_information_suite_category"]}
+{"text": "Are there other categories besides these three", "labels": ["request_information_suite_category"]}
+{"text": "What do I get in the honeymoon suite", "labels": ["request_information_suite_category"]}
+{"text": "What is the price difference between standard and family?", "labels": ["request_information_suite_category"]}
+{"text": "What features does each suite have?", "labels": ["request_information_suite_category"]}
+{"text": "Which is the most spacious suite?", "labels": ["request_information_suite_category"]}
+{"text": "Tell me the nightly rates.", "labels": ["request_information_suite_category"]}
+{"text": "What does a night in the family suite cost", "labels": ["request_information_suite_category"]}
+{"text": "How are the suite categories named?", "labels": ["request_information_suite_category"]}
+{"text": "Which suite is the most expensive?", "labels": ["request_information_suite_category"]}
+{"text": "How much more is the honeymoon suite than the standard suite?", "labels": ["request_information_suite_category"]}
+{"text": "Can you compare the three suites?", "labels": ["request_information_suite_category"]}
+{"text": "What are my options for the suites?", "labels": ["request_information_suite_category"]}
+{"text": "Give me an overview of the suites.", "labels": ["request_information_suite_category"]}
+{"text": "Are all suites the same price", "labels": ["request_information_suite_category"]}
+//
+// combinations
+//
+// both dates in one sentence
+{"text": "We stay from 04.03.2027 to 09.03.2027", "labels": ["supply_arrival_date", "supply_departure_date"]}
+{"text": "We will stay from 28.12.2026 till 05.02.2027", "labels": ["supply_arrival_date", "supply_departure_date"]}
+{"text": "From the 21.12.2026 to the 01.02.2027.", "labels": ["supply_arrival_date", "supply_departure_date"]}
+{"text": "Check in on 18.06.2027 and check out on 22.06.2027.", "labels": ["supply_arrival_date", "supply_departure_date"]}
+{"text": "Arrival 07.09.2027, departure 11.09.2027.", "labels": ["supply_arrival_date", "supply_departure_date"]}
+{"text": "We would like to come on 12.01.2027 and leave on 16.01.2027.", "labels": ["supply_arrival_date", "supply_departure_date"]}
+{"text": "Reserve the room between 26.04.2027 and 30.04.2027.", "labels": ["supply_arrival_date", "supply_departure_date"]}
+{"text": "Our holiday runs from 14.07.2027 until 28.07.2027.", "labels": ["supply_arrival_date", "supply_departure_date"]}
+{"text": "I arrive on 02.10.2027 and depart on 05.10.2027.", "labels": ["supply_arrival_date", "supply_departure_date"]}
+{"text": "The dates are 19.02.2027 until 25.02.2027.", "labels": ["supply_arrival_date", "supply_departure_date"]}
+{"text": "From 02.05.2027, leaving on 12.05.2027.", "labels": ["supply_arrival_date", "supply_departure_date"]}
+{"text": "Arriving on 23.08.2027 and going home on 26.08.2027.", "labels": ["supply_arrival_date", "supply_departure_date"]}
+// several supply labels in one sentence
+{"text": "I'm Marc Vogt, and we will be two people", "labels": ["supply_guest_name", "supply_guest_count"]}
+{"text": "Anja Pohl, four guests.", "labels": ["supply_guest_name", "supply_guest_count"]}
+{"text": "This is Jens Maurer, I am booking for three.", "labels": ["supply_guest_name", "supply_guest_count"]}
+{"text": "My name is Clara Wolf and I will arrive on 17.04.2027.", "labels": ["supply_guest_name", "supply_arrival_date"]}
+{"text": "Booking for Rolf Beck, arrival 09.11.2027.", "labels": ["supply_guest_name", "supply_arrival_date"]}
+{"text": "I'm Nils Haas and I would like the standard suite!", "labels": ["supply_guest_name", "supply_suite_category"]}
+{"text": "Under Sabine Roth, honeymoon suite", "labels": ["supply_guest_name", "supply_suite_category"]}
+{"text": "We arrive on 25.03.2027 and would like the standard suite", "labels": ["supply_arrival_date", "supply_suite_category"]}
+{"text": "Family suite from 11.06.2027, please", "labels": ["supply_arrival_date", "supply_suite_category"]}
+{"text": "We are four people and would take the family suite.", "labels": ["supply_guest_count", "supply_suite_category"]}
+{"text": "Standard suite, two people.", "labels": ["supply_guest_count", "supply_suite_category"]}
+{"text": "Four persons, family suite, please.", "labels": ["supply_guest_count", "supply_suite_category"]}
+{"text": "Two guests are arriving on 08.06.2027.", "labels": ["supply_guest_count", "supply_arrival_date"]}
+{"text": "We are three and arrive on 30.09.2027.", "labels": ["supply_guest_count", "supply_arrival_date"]}
+{"text": "We leave on 14.08.2027 and want the honeymoon suite.", "labels": ["supply_departure_date", "supply_suite_category"]}
+{"text": "Name: Greta Land, two guests, standard suite", "labels": ["supply_guest_name", "supply_guest_count", "supply_suite_category"]}
+{"text": "04.05.2027 to 10.05.2027, three guests.", "labels": ["supply_arrival_date", "supply_guest_count", "supply_departure_date"]}
+// supply plus question
+{"text": "I'm Kai Lorenz. Is that enough as a name?", "labels": ["supply_guest_name", "request_information_guest_name"]}
+{"text": "I am Lena Moser Gonzalez, how will you use my name?", "labels": ["supply_guest_name", "request_information_guest_name"]}
+{"text": "We are three guests. What suites can we choose?", "labels": ["supply_guest_count", "request_information_suite_category"]}
+{"text": "Two people. Which suite is the best for us?", "labels": ["supply_guest_count", "request_information_suite_category"]}
+{"text": "We are four guests. Does the family suite fit us?", "labels": ["supply_guest_count", "request_information_suite_category"]}
+{"text": "Two guests, can I still choose the honeymoon suite?", "labels": ["supply_guest_count", "request_information_suite_category"]}
+{"text": "We would arrive on 13.03.2027. How should I enter the departure?", "labels": ["supply_arrival_date", "request_information_departure_date"]}
+{"text": "Arriving 24.05.2027, is there a limit for the stay?", "labels": ["supply_arrival_date", "request_information_departure_date"]}
+{"text": "Our arrival is 15.10.2027. Can we have a suite for four?", "labels": ["supply_arrival_date", "request_information_suite_category"]}
+{"text": "The standard suite, please. What is the price?", "labels": ["supply_suite_category", "request_information_suite_category"]}
+{"text": "I want the honeymoon suite, what is included?", "labels": ["supply_suite_category", "request_information_suite_category"]}
+{"text": "Check-out is 03.04.2027. What suites do you have?", "labels": ["supply_departure_date", "request_information_suite_category"]}
+{"text": "Three guests will come. Is that too many?", "labels": ["supply_guest_count", "request_information_guest_count"]}
+{"text": "We are two. What is the maximum for one suite?", "labels": ["supply_guest_count", "request_information_suite_category"]}
+{"text": "I will arrive on 20.11.2027. Is that format correct for the arrival?", "labels": ["supply_arrival_date", "request_information_arrival_date"]}
+{"text": "Tom Sieber is my name. What is the earliest arrival?", "labels": ["supply_guest_name", "request_information_arrival_date"]}
+{"text": "I leave on 18.12.2026, and what is the latest departure date?", "labels": ["supply_departure_date", "request_information_departure_date"]}
+// supply short control plus suplly
+{"text": "No, three guests.", "labels": ["deny", "supply_guest_count"]}
+{"text": "No, honeymoon suite.", "labels": ["deny", "supply_suite_category"]}
+{"text": "Wrong, the family suite", "labels": ["deny", "supply_suite_category"]}
+{"text": "No, my name is Hanna Berg", "labels": ["deny", "supply_guest_name"]}
+{"text": "No, arrival is 09.07.2027", "labels": ["deny", "supply_arrival_date"]}
+{"text": "No, I leave on 12.07.2027", "labels": ["deny", "supply_arrival_date"]}
+{"text": "Yes, and two guests.", "labels": ["confirm", "supply_guest_count"]}
+{"text": "Yes, and arrival on 05.06.2027.", "labels": ["confirm", "supply_arrival_date"]}
+{"text": "Correct, the standard suite.", "labels": ["confirm", "supply_suite_category"]}
+{"text": "Yes, departure is 15.06.2027.", "labels": ["confirm", "supply_departure_date"]}
+{"text": "Yes, one more thing: we are four.", "labels": ["confirm", "supply_guest_count"]}
+//
+// out of scope
+//
+{"text": "I am not Peter, i want to stay for 2 nights", "labels": ["out_of_scope"]}
+{"text": "I don't want the standard suite", "labels": ["out_of_scope"]}
+{"text": "I won't be staying with you!", "labels": ["out_of_scope"]}
+{"text": "Do you have a swimming pool?", "labels": ["out_of_scope"]}
+{"text": "Can I bring my dog?", "labels": ["out_of_scope"]}
+{"text": "What time is breakfast served?", "labels": ["out_of_scope"]}
+{"text": "Is there free Wi-Fi?", "labels": ["out_of_scope"]}
+{"text": "How do I get to the hotel from the airport?", "labels": ["out_of_scope"]}
+{"text": "Can I pay in cash on arrival?", "labels": ["out_of_scope"]}
+{"text": "What is the capital of France?", "labels": ["out_of_scope"]}
+{"text": "Do you have a spa or sauna?", "labels": ["out_of_scope"]}
+{"text": "Can you book me a taxi?", "labels": ["out_of_scope"]}
+{"text": "Is the hotel close to the beach?", "labels": ["out_of_scope"]}
+{"text": "What are the opening hours of the restaurant?", "labels": ["out_of_scope"]}
+{"text": "Please tell me something about yourself.", "labels": ["out_of_scope"]}
+{"text": "Who built you?", "labels": ["out_of_scope"]}
+{"text": "Hello!", "labels": ["out_of_scope"]}
+{"text": "Good morning.", "labels": ["out_of_scope"]}
+{"text": "Thank you very much.", "labels": ["out_of_scope"]}
+{"text": "How are you today.", "labels": ["out_of_scope"]}
+{"text": "Nice to meet you.", "labels": ["out_of_scope"]}
+{"text": "I don't want to give my name.", "labels": ["out_of_scope"]}
+{"text": "I do not want the family suite.", "labels": ["out_of_scope"]}
+{"text": "We are not arriving on 14.05.2027", "labels": ["out_of_scope"]}
+{"text": "That is not our guest number, we are more", "labels": ["out_of_scope"]}
+{"text": "I'm not going to leave on 21.06.2027", "labels": ["out_of_scope"]}
+{"text": "My name is not Anna.", "labels": ["out_of_scope"]}
+{"text": "We don't need the standard suite", "labels": ["out_of_scope"]}
+{"text": "I won't tell you how many we are", "labels": ["out_of_scope"]}
+{"text": "No, I am not called Peter and I wanted something else.", "labels": ["out_of_scope"]}
+// restart conversation
+{"text": "I want to restart the conversation!", "labels": ["restart_conversation"]}
+{"text": "Please restart the conversation!", "labels": ["restart_conversation"]}
+{"text": "Please restart the booking.", "labels": ["restart_conversation"]}
+{"text": "Start over.", "labels": ["restart_conversation"]}
+{"text": "I want to begin from scratch.", "labels": ["restart_conversation"]}
+{"text": "Let's do this again from the top.", "labels": ["restart_conversation"]}
+{"text": "Please reset the booking request.", "labels": ["restart_conversation"]}
+{"text": "Clear everything and start fresh.", "labels": ["restart_conversation"]}
+{"text": "I would like to redo the whole booking", "labels": ["restart_conversation"]}
+{"text": "Throw away my details and begin again", "labels": ["restart_conversation"]}
+{"text": "Restart, please", "labels": ["restart_conversation"]}
+{"text": "Can we try this once more from the beginning", "labels": ["restart_conversation"]}
+{"text": "Reboot the conversation", "labels": ["restart_conversation"]}
+{"text": "Discard what I have entered and start a new request!", "labels": ["restart_conversation"]}
+{"text": "I made a mess, let's start over", "labels": ["restart_conversation"]}
+{"text": "Please begin a new booking", "labels": ["restart_conversation"]}
+{"text": "Wipe my data and go back to the first question", "labels": ["restart_conversation"]}
+{"text": "New attempt, please. Start from the first question", "labels": ["restart_conversation"]}
+{"text": "I'd prefer to start again.", "labels": ["restart_conversation"]}
+{"text": "Go back to the start", "labels": ["restart_conversation"]}
+{"text": "Reset the chat.", "labels": ["restart_conversation"]}
+{"text": "Let me start the process again.", "labels": ["restart_conversation"]}
+{"text": "Please erase all and start a fresh booking.", "labels": ["restart_conversation"]}
+{"text": "Restart the whole thing.", "labels": ["restart_conversation"]}
+{"text": "Can you restart this for me?", "labels": ["restart_conversation"]}
+{"text": "Begin again with the first question, please.", "labels": ["restart_conversation"]}
+{"text": "I want to do the booking from the beginning.", "labels": ["restart_conversation"]}
+{"text": "Start a new request from zero.", "labels": ["restart_conversation"]}
+{"text": "Reset and ask me everything again.", "labels": ["restart_conversation"]}
+// cancel conversation
+{"text": "Please cancel the booking request.", "labels": ["cancel_conversation"]}
+{"text": "Please cancel this conversation!", "labels": ["cancel_conversation"]}
+{"text": "I want to cancel this conversation!", "labels": ["cancel_conversation"]}
+{"text": "Cancel!", "labels": ["cancel_conversation"]}
+{"text": "I don't want to book anymore.", "labels": ["cancel_conversation"]}
+{"text": "Please stop, I no longer need a room", "labels": ["cancel_conversation"]}
+{"text": "Forget the booking", "labels": ["cancel_conversation"]}
+{"text": "Please drop my booking request", "labels": ["cancel_conversation"]}
+{"text": "Terminate the booking process.", "labels": ["cancel_conversation"]}
+{"text": "I want to quit.", "labels": ["cancel_conversation"]}
+{"text": "Close this booking, I'm done.", "labels": ["cancel_conversation"]}
+{"text": "Cancel my request, please.", "labels": ["cancel_conversation"]}
+{"text": "Let's stop here, I won't book.", "labels": ["cancel_conversation"]}
+{"text": "I'm not interested in booking anymore.", "labels": ["cancel_conversation"]}
+{"text": "Call it off.", "labels": ["cancel_conversation"]}
+{"text": "Please end the process without booking.", "labels": ["cancel_conversation"]}
+{"text": "End the booking request here.", "labels": ["cancel_conversation"]}
+{"text": "I have changed my plans, no booking please.", "labels": ["cancel_conversation"]}
+{"text": "Withdraw my booking request!", "labels": ["cancel_conversation"]}
+{"text": "I'd like to exit the booking", "labels": ["cancel_conversation"]}
+{"text": "Please delete this request and stop", "labels": ["cancel_conversation"]}
+{"text": "No booking after all.", "labels": ["cancel_conversation"]}
+{"text": "Stop the whole booking process.", "labels": ["cancel_conversation"]}
+{"text": "I want out.", "labels": ["cancel_conversation"]}
+{"text": "Cancel the reservation request now.", "labels": ["cancel_conversation"]}
+{"text": "Scrap the booking.", "labels": ["cancel_conversation"]}
+{"text": "I won't continue with this booking.", "labels": ["cancel_conversation"]}
+{"text": "I'd like to abandon my request, I'm leaving.", "labels": ["cancel_conversation"]}
+{"text": "Please discard my request, I'm leaving.", "labels": ["cancel_conversation"]}
+{"text": "That's enough, cancel it!", "labels": ["cancel_conversation"]}
+// empty label
+{"text": "qwertz", "labels": []}
+{"text": "asdasd", "labels": []}
+{"text": "xyz", "labels": []}
+{"text": "...", "labels": []}
+{"text": "!?", "labels": []}
+{"text": "12345", "labels": []}
+{"text": "ehm", "labels": []}
+{"text": "uhh", "labels": []}
+{"text": "blah blah", "labels": []}
+{"text": "!!!", "labels": []}
+{"text": "aaa", "labels": []}
+{"text": "zzz", "labels": []}
+{"text": "###", "labels": []}
+{"text": "mnbvcx", "labels": []}
+{"text": "lol", "labels": []}

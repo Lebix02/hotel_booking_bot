@@ -1,0 +1,27 @@
+{
+  "labels": [
+    "confirm",
+    "deny",
+    "supply_guest_name",
+    "supply_arrival_date",
+    "supply_departure_date",
+    "supply_guest_count",
+    "supply_suite_category",
+    "request_information_guest_name",
+    "request_information_arrival_date",
+    "request_information_departure_date",
+    "request_information_guest_count",
+    "request_information_suite_category",
+    "out_of_scope",
+    "restart_conversation",
+    "cancel_conversation"
+  ],
+  "base_model": "BAAI/bge-small-en-v1.5",
+  "setfit_version": "1.2.0",
+  "seed": 42,
+  "batch_size": 16,
+  "num_epochs": 1,
+  "threshold": 0.5,
+  "train_file": "train.jsonl",
+  "eval_file": "eval.jsonl"
+}

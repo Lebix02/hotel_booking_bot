@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hotel-booking-bot"
+version = "0.2.0"
+description = "Multilabel intent classification (SetFit) and rule-based slot filling for simulated hotel booking requests"
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [{ name = "Paul Hinrichs" }]
+dependencies = [
+    "setfit>=1.1.2",
+    "tzdata; platform_system == 'Windows'"
+]
+
+[project.optional-dependencies]
+training = [
+    "setfit>=1.1.2",
+    "datasets",
+    "scikit-learn",
+    "numpy",
+]
+dev = [
+    "pytest>=8",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
