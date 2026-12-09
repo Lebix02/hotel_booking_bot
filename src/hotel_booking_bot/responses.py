@@ -136,14 +136,14 @@ def render_confirmation_question(
                     for u in confirmation.proposed_updates
                 )
                 verb = "change" if any(u.is_replacement for u in confirmation.proposed_updates) else "enter"
-                return f"Should I {verb} the following? {items} (yes/no)"
+                return f"Should I {verb} the following? {items}"
             case "summary":
                 details = _booking_lines(booking) if booking else ""
                 return f"You succesfully supplied all information. Here is your booking request summary - {details}. Is everything correct?"
             case "restart": 
-                return f"Do you really want to restart? All entered data will be discarded. (yes/no)"
+                return f"Do you really want to restart? All entered data will be discarded."
             case "cancelation":
-                return "Do you really want to cancel the booking request? (yes/no)"
+                return "Do you really want to cancel the booking request?"
         raise ValueError(f"Unsupported confirmation kind: {confirmation}")
     
 
