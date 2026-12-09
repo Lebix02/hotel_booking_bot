@@ -12,8 +12,15 @@ THEME = gr.themes.Base().set(
 )
 
 CSS = """
-#chat [data-testid="user"] { backround: #74D1E7 !important; color: #1F2A44 !important; }
-#chat [data-testid="bot"] { backround: #1F2A44 !important; color: #FFFFFF !important; }
+#chat div.message.bot { background: #1F2A44 !important; border_color: #1F2A44 !important; }
+#chat div.message.user { background: #74D1E7 !important; border_color: #74D1E7 !important; }
+
+#chat div.message div.message,
+#chat [data-testid="user"],
+#chat [data-testid="bot"] { background: transparent !important; }
+
+#chat div.message.user, #chat div.message.user * { color: #FFFFFF !important; }
+#chat div.message.bot, #chat div.message.bot * { color: #FFFFFF !important; }
 """
 
 def _msg(role: str, content: str) -> dict[str, str]:
@@ -44,8 +51,8 @@ def build_demo(manager: ConversationManager) -> gr.Blocks:
         )
 
     with gr.Blocks(title="InnSider") as demo:
-        chat = gr.Chatbot(elem_id="chat")
-        box = gr.Textbox(placeholder="Last message", show_label=False)
+        chat = gr.Chatbot(elem_id="chat", label="Chatbot: InnSider")
+        box = gr.Textbox(placeholder="Enter your message here", show_label=False)
         new_booking = gr.Button("New booking conversation", variant="primary")
         state = gr.State()
 
