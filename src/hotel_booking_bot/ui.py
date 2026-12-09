@@ -27,7 +27,12 @@ def _msg(role: str, content: str) -> dict[str, str]:
     return {"role": role, "content": content}
 
 def launch_ui(manager: ConversationManager) -> None:
-    build_demo(manager).launch(theme=THEME, css=CSS)
+    build_demo(manager).launch(
+        theme=THEME,
+        css=CSS,
+        server_name="0.0.0.0",
+        server_port=7860,
+    )
 
 def build_demo(manager: ConversationManager) -> gr.Blocks:
     def init():
