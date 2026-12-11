@@ -2,12 +2,15 @@
 # author: paul hinrichs
 
 from datetime import date
+import random
+from collections.abc import Sequence
 
 from hotel_booking_bot.config import BookingField, SUITE_CATALOGUE, DATE_INPUT_FORMAT
 from hotel_booking_bot.state import PendingConfirmation, BookingData
 from hotel_booking_bot.extraction import ExtractionIssue
 from hotel_booking_bot.validation import ValidationIssue
 
+_rng = random.Random()
 
 EXTRACTION_CLARIFICATIONS: dict[str, str] = {
     "guest_count_not_found": (
@@ -54,24 +57,48 @@ VALIDATION_CLARIFICATIONS: dict[str, str] = {
     "suite_capacity_exceeded": "That suite cannot host this many guests. Please adjust the suite category or the guest count.",
 }
 
-_COLLECTION_PROMPTS:  dict[tuple[BookingField, ...], str]= {
+_COLLECTION_PROMPTS:  dict[tuple[BookingField, ...], tuple[str]]= {
     ("guest_name",): (
-        "What name should I enter for the booking request?"
+        "What name should I enter for the booking request?",
+        "Under which name should the booking request be made?",
+        "May I have the guest name for the booking request?",
+        "Whose name should be on the booking request?",
+        "Please tell me the name I should put on the booking request."
     ),
     ("arrival_date", "departure_date",): (
-        "What are your arrival and departure dates? Please use the dd.mm.yyyy format for both dates."
+        "What are your arrival and departure dates? Please use the dd.mm.yyyy format for both dates.",
+        "When would you like to arrive and when will you leave? Please give both dates in dd.mm.yyyy format.",
+        "Please tell me your arrival date first and your departure date second, both in the dd.mm.yyyy format.",
+        "When would you like to stay? I need the arrival and the departure date in the dd.mm.yyyy format please.",
+        "Which period should I book? Please provide the arrival and departure date in dd.mm.yyyy format."
     ),
     ("arrival_date",): (
-        "On what date will you be arriving? Please use the dd.mm.yyyy format."
+        "On what date will you be arriving? Please use the dd.mm.yyyy format.",
+        "When would you like to arrive? Please give the date in the dd.mm.yyyy format.",
+        "Please tell me your arrival date in the dd.mm.yyyy format.",
+        "Which day will your stay begin? Please use the dd.mm.yyyy format.",
+        "What is your planned check-in date? Use the dd.mm.yyyy format please."
     ),
     ("departure_date",): (
-        "On what date will you be leaving? Please use the dd.mm.yyyy format."
+        "On what date will you be leaving? Please use the dd.mm.yyyy format.",
+        "When would you like to depart? Please give the date in the dd.mm.yyyy format.",
+        "Please tell me your departure date in the dd.mm.yyyy format.",
+        "Which day will you stay with us end? Use the dd.mm.yyyy format please.",
+        "What is you planned check-out date? Please give the date in dd.mm.yyyy format."
     ),
     ("guest_count",): (
-        "How many guests will you be in total?"
+        "How many guests will you be in total?",
+        "How many guest will be staying with us in total?",
+        "Please tell me the total number of guests for the booking request.",
+        "For how many guests should i make the booking request?",
+        "What is the total numbr of guests, including yourself?"
     ),
     ("suite_category",): (
-        "Which suite would you like to choose: Standard Suite, Family Suite, or Honeymoon Suite?"
+        "Which suite would you like to choose: Standard Suite, Family Suite, or Honeymoon Suite?",
+        "Which suite category do you prefer: Standard Sutie, Family Suite, or Honeymoon Suite?",
+        "Please choose one of our suites: Standard Sutie, Family Suite, or Honeymoon Suite.",
+        "What kind of suite are you looking to book for your stay? We offer Standard Suties, Family Suites, and Honeymoon Suites.",
+        "Which of our suite categories should I enter for you: Standard Sutie, Family Suite, or Honeymoon Suite?"
     ),
 } 
 
@@ -82,6 +109,13 @@ _FIELD_LABELS: dict[str, str] = {
     "guest_count": "guest count",
     "suite_category": "suite category",
 }
+
+def _pick(options: str | Sequence[str]) -> str:
+    if isinstance(options, str):
+        return options
+    if not options:
+        raise ValueError("Cannot pick from an empty collection of replies.")
+    return _rng.choice(options)
 
 def _format_value(field: str, value) -> str:
     if isinstance(value, date):
@@ -100,12 +134,11 @@ def _booking_lines(booking: BookingData) -> str:
 
 def render_collection_prompt(requested_fields: tuple[BookingField, ...],) -> str:
     """Render a random prompt from a collection of prompts for each supported collection step."""
-
-    """TODO: Insert more prompts and implement randomness!"""
     try:
-        return _COLLECTION_PROMPTS[requested_fields]
+        options = _COLLECTION_PROMPTS[requested_fields]
     except KeyError:
         raise ValueError(f"Unsupported collection fields: {requested_fields!r}") from None
+    return _pick(options)
 
 def render_issue_clarifications(
         extraction_issues: tuple[ExtractionIssue, ...],
@@ -145,7 +178,6 @@ def render_confirmation_question(
             case "cancelation":
                 return "Do you really want to cancel the booking request?"
         raise ValueError(f"Unsupported confirmation kind: {confirmation}")
-    
 
 def render_out_of_scope_turn(requested_fields: tuple[BookingField, ...],) -> str:
     text = "I can only help with your hotel booking request."

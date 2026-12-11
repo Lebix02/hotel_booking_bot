@@ -58,11 +58,9 @@ def build_demo(manager: ConversationManager) -> gr.Blocks:
     with gr.Blocks(title="InnSider") as demo:
         chat = gr.Chatbot(elem_id="chat", label="Chatbot: InnSider")
         box = gr.Textbox(placeholder="Enter your message here", show_label=False)
-        new_booking = gr.Button("New booking conversation", variant="primary")
         state = gr.State()
 
         demo.load(init, outputs=[chat, state, box])
-        new_booking.click(init, outputs=[chat, state, box])
         box.submit(respond, [box, chat, state], [chat, state, box])
 
     return demo
