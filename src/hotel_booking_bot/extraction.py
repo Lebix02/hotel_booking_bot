@@ -56,12 +56,15 @@ class RuleBasedExtractor:
         if not isinstance(text, str):
             raise TypeError("Extractor input must be str.")
 
+        has_label = bool(labels)
+        context_fields = () if has_label else requested_fields
+
         candidates: list[BookingCandidate] = []
         issues: list[ExtractionIssue] = []
 
         if (
             "supply_guest_name" in labels
-            or "guest_name" in requested_fields
+            or "guest_name" in context_fields
         ):
             name_result = self._extract_guest_name(
                 text=text,
@@ -72,7 +75,7 @@ class RuleBasedExtractor:
 
         if (
             "supply_guest_count" in labels
-            or "guest_count" in requested_fields
+            or "guest_count" in context_fields
         ):
             count_result = self._extract_guest_count(text)
             candidates.extend(count_result.candidates)
@@ -80,7 +83,7 @@ class RuleBasedExtractor:
 
         if (
             "supply_suite_category" in labels
-            or "suite_category" in requested_fields
+            or "suite_category" in context_fields
         ):
                     suite_result = self._extract_suite_category(text)
                     candidates.extend(suite_result.candidates)
@@ -89,8 +92,8 @@ class RuleBasedExtractor:
         if (
             "supply_arrival_date" in labels
             or "supply_departure_date" in labels
-            or "arrival_date" in requested_fields
-            or "departure_date" in requested_fields
+            or "arrival_date" in context_fields
+            or "departure_date" in context_fields
         ):
             date_result = self._extract_date(
                 text=text,
@@ -213,6 +216,23 @@ class RuleBasedExtractor:
         r"(?P<value>[0-9]{2}\.[0-9]{2}\.[0-9]{4})"
         r"(?![\w/+-]|\.[0-9])"
     )
+    _LETTER_PATTERN = re.compile(r"[^\W\d_]")
+
+    @classmethod
+    def _is_plain_date_answer(
+            cls,
+            text: str,
+            matches: tuple[re.Match[str], ...],
+            requested_fields: RequestedFields,
+    ) -> bool:
+        open_dates = [
+            f for f in requested_fields
+            if f in ("arrival_date", "departure_date")
+        ]
+        if len(matches) != 1 or len(open_dates) != 1:
+            return False
+        remainder = text[:matches[0].start()] + text[matches[0].end():]
+        return cls._LETTER_PATTERN.search(remainder) is None
 
     def _extract_date(
             self,
@@ -222,10 +242,13 @@ class RuleBasedExtractor:
     ) -> ExtractionResult:
         """Extract dates for the supllied arrival/departure labels."""
 
+        matches = tuple(self._DATE_PATTERN.finditer(text))
+        plain_answer = self._is_plain_date_answer(text, matches, requested_fields)
+
         labelled_arrival = "supply_arrival_date" in labels
         labelled_departure = "supply_departure_date" in labels
         
-        if labelled_arrival or labelled_departure:
+        if (labelled_arrival or labelled_departure) and not plain_answer:
             arrival_supplied = labelled_arrival
             departure_supplied = labelled_departure
         else:
@@ -242,8 +265,6 @@ class RuleBasedExtractor:
             field = "arrival_date"
         else: 
             field = "departure_date"
-
-        matches = tuple(self._DATE_PATTERN.finditer(text))
 
         if not matches:
             return ExtractionResult(

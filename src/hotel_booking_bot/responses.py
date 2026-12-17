@@ -130,7 +130,7 @@ def _booking_lines(booking: BookingData) -> str:
         value = getattr(booking, field)
         if value is not None:
             parts.append(f"{_FIELD_LABELS[field]}: {_format_value(field, value)}")
-    return "; ".join(parts)
+    return "\n".join(parts)
 
 def render_collection_prompt(requested_fields: tuple[BookingField, ...],) -> str:
     """Render a random prompt from a collection of prompts for each supported collection step."""
@@ -172,7 +172,7 @@ def render_confirmation_question(
                 return f"Should I {verb} the following? {items}"
             case "summary":
                 details = _booking_lines(booking) if booking else ""
-                return f"You succesfully supplied all information. Here is your booking request summary - {details}. Is everything correct?"
+                return f"You succesfully supplied all information. Here is your booking request summary:\n {details}\n Is everything correct?"
             case "restart": 
                 return f"Do you really want to restart? All entered data will be discarded."
             case "cancelation":
@@ -191,8 +191,8 @@ def render_summary(booking: BookingData) -> str:
     total = nights * suite.price_eur
     return (
         f"\n"
-        "Thank you! Your booking request has been recorded - "
-        f"{_booking_lines(booking)}. "
+        "Thank you! Your booking request has been recorded: \n"
+        f"{_booking_lines(booking)}.\n"
         f"{nights} night(s) at {suite.price_eur} EUR = {total} EUR in total."
     )
 
@@ -207,12 +207,22 @@ def render_information_answer(requested_fields: tuple[BookingField, ...],) -> st
                         for s in SUITE_CATALOGUE.values()
                     ) + "."
                 )
+                answers.append(f"\n")
+                answers.append("All booking data will only be stored for the duration of this simulated conversation and deleted after.")
             case "guest_name":
-                answers.append("I need one name under which the booking is entered.")
+                answers.append("I need at least a first and a last name under which the booking is entered.")
+                answers.append(f"\n")
+                answers.append("All booking data will only be stored for the duration of this simulated conversation and deleted after.")
             case "arrival_date" | "departure_date":
                 answers.append("Dates are expected in the dd.mm.yyyy format.")
+                answers.append(f"\n")
+                answers.append("Please make sure that your arrival date is before the departure date.")
+                answers.append(f"\n")
+                answers.append("All booking data will only be stored for the duration of this simulated conversation and deleted after.")
             case "guest_count":
                 answers.append("Please give the total number of guests.")
+                answers.append(f"\n")
+                answers.append("All booking data will only be stored for the duration of this simulated conversation and deleted after.")
     return " ".join(dict.fromkeys(answers))
 
 def render_restart_notice() -> str:
