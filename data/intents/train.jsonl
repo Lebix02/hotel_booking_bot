@@ -108,7 +108,7 @@
 //
 {"text": "We would like to arrive on 03.01.2027.", "labels": ["supply_arrival_date"]}
 {"text": "I will be arriving 01.01.2027.", "labels": ["supply_arrival_date"]}
-{"text": "Out stay begins on 15.12.2026", "labels": ["supply_arrival_date"]}
+{"text": "Our stay begins on 15.12.2026", "labels": ["supply_arrival_date"]}
 {"text": "Could you note 23.12.2026 as the day we arrive?", "labels": ["supply_arrival_date"]}
 {"text": "Check-in would be on 02.03.2027 for us", "labels": ["supply_arrival_date"]}
 {"text": "We get to the hotel on 17.05.2027", "labels": ["supply_arrival_date"]}
@@ -391,7 +391,7 @@
 //
 // combinations
 //
-// both dates in one sentence
+// supply both dates
 {"text": "We stay from 04.03.2027 to 09.03.2027", "labels": ["supply_arrival_date", "supply_departure_date"]}
 {"text": "We will stay from 28.12.2026 till 05.02.2027", "labels": ["supply_arrival_date", "supply_departure_date"]}
 {"text": "From the 21.12.2026 to the 01.02.2027.", "labels": ["supply_arrival_date", "supply_departure_date"]}
@@ -404,12 +404,30 @@
 {"text": "The dates are 19.02.2027 until 25.02.2027.", "labels": ["supply_arrival_date", "supply_departure_date"]}
 {"text": "From 02.05.2027, leaving on 12.05.2027.", "labels": ["supply_arrival_date", "supply_departure_date"]}
 {"text": "Arriving on 23.08.2027 and going home on 26.08.2027.", "labels": ["supply_arrival_date", "supply_departure_date"]}
-// several supply labels in one sentence
+// supply guest name and dates
+{"text": "I'm Hans-Peter Müller, and we would love to stay from 23.12.2026 till 25.12.2026.", "labels": ["supply_guest_name", "supply_arrival_date", "supply_departure_date"]}
+{"text": "I am called Sarah Winter. Please note 23.12.2027 as the arrival date and 25.12.2027 as our departure date.", "labels": ["supply_guest_name", "supply_arrival_date", "supply_departure_date"]}
+{"text": "The reservation is for me, Sophie Peters and i would like to book from 13.12.2026 until 27.12.2026.", "labels": ["supply_guest_name", "supply_arrival_date", "supply_departure_date"]}
+{"text": "My name is Clara Wolf and I will arrive on 17.04.2027.", "labels": ["supply_guest_name", "supply_arrival_date"]}
+{"text": "My name is Theodor Wolf and I will depart on 28.04.2027.", "labels": ["supply_guest_name", "supply_departure_date"]}
+{"text": "Booking for Rolf Beck, arrival 09.11.2027.", "labels": ["supply_guest_name", "supply_arrival_date"]}
+{"text": "Booking for Andrea Beck, departure 14.11.2027.", "labels": ["supply_guest_name", "supply_departure_date"]}
+{"text": "My name is Paul Hinrichs and I would like to arrive on 03.01.2027.", "labels": ["supply_guest_name", "supply_arrival_date"]}
+{"text": "My name is Paul Hinrichs and I would like to depart on 14.01.2027.", "labels": ["supply_guest_name", "supply_departure_date"]}
+{"text": "Hello, my name is Peter Pan, I will be arriving 01.01.2027.", "labels": ["supply_guest_name", "supply_arrival_date"]}
+{"text": "Hello, my name is Peter Pan, I will be leaving 19.01.2027.", "labels": ["supply_guest_name", "supply_departure_date"]}
+// supply guest name and guest count
 {"text": "I'm Marc Vogt, and we will be two people", "labels": ["supply_guest_name", "supply_guest_count"]}
 {"text": "Anja Pohl, four guests.", "labels": ["supply_guest_name", "supply_guest_count"]}
 {"text": "This is Jens Maurer, I am booking for three.", "labels": ["supply_guest_name", "supply_guest_count"]}
-{"text": "My name is Clara Wolf and I will arrive on 17.04.2027.", "labels": ["supply_guest_name", "supply_arrival_date"]}
-{"text": "Booking for Rolf Beck, arrival 09.11.2027.", "labels": ["supply_guest_name", "supply_arrival_date"]}
+{"text": "Please note Peter Mafay for the reservation, I want to book for four guests.", "labels": ["supply_guest_name", "supply_guest_count"]}
+{"text": "I am Hanna and i would like to book for two, please.", "labels": ["supply_guest_name", "supply_guest_count"]}
+{"text": "The reservation is for Lisa. I will stay with my brother, so two guests.", "labels": ["supply_guest_name", "supply_guest_count"]}
+{"text": "Good evening, I am Stefan Keller. We are two people, me and my wife.", "labels": ["supply_guest_name", "supply_guest_count"]}
+{"text": "This is Nadine Hartmann speaking. We are a family of three.", "labels": ["supply_guest_name", "supply_guest_count"]}
+{"text": "I go by Felix Neumann and there will be two persons staying..", "labels": ["supply_guest_name", "supply_guest_count"]}
+{"text": "The booking should be in the name of Claudia Zimmer. I will be traveling alone.", "labels": ["supply_guest_name", "supply_guest_count"]}
+// supply guest name and suite category
 {"text": "I'm Nils Haas and I would like the standard suite!", "labels": ["supply_guest_name", "supply_suite_category"]}
 {"text": "Under Sabine Roth, honeymoon suite", "labels": ["supply_guest_name", "supply_suite_category"]}
 {"text": "We arrive on 25.03.2027 and would like the standard suite", "labels": ["supply_arrival_date", "supply_suite_category"]}
@@ -485,7 +503,9 @@
 {"text": "We don't need the standard suite", "labels": ["out_of_scope"]}
 {"text": "I won't tell you how many we are", "labels": ["out_of_scope"]}
 {"text": "No, I am not called Peter and I wanted something else.", "labels": ["out_of_scope"]}
+//
 // restart conversation
+//
 {"text": "I want to restart the conversation!", "labels": ["restart_conversation"]}
 {"text": "Please restart the conversation!", "labels": ["restart_conversation"]}
 {"text": "Please restart the booking.", "labels": ["restart_conversation"]}
@@ -515,7 +535,9 @@
 {"text": "I want to do the booking from the beginning.", "labels": ["restart_conversation"]}
 {"text": "Start a new request from zero.", "labels": ["restart_conversation"]}
 {"text": "Reset and ask me everything again.", "labels": ["restart_conversation"]}
+//
 // cancel conversation
+//
 {"text": "Please cancel the booking request.", "labels": ["cancel_conversation"]}
 {"text": "Please cancel this conversation!", "labels": ["cancel_conversation"]}
 {"text": "I want to cancel this conversation!", "labels": ["cancel_conversation"]}
@@ -546,7 +568,9 @@
 {"text": "I'd like to abandon my request, I'm leaving.", "labels": ["cancel_conversation"]}
 {"text": "Please discard my request, I'm leaving.", "labels": ["cancel_conversation"]}
 {"text": "That's enough, cancel it!", "labels": ["cancel_conversation"]}
+//
 // empty label
+//
 {"text": "qwertz", "labels": []}
 {"text": "asdasd", "labels": []}
 {"text": "xyz", "labels": []}
