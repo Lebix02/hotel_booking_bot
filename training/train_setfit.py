@@ -19,7 +19,6 @@ from hotel_booking_bot.config import (
     DATA_DIR,
     DECISION_THRESHOLD,
     LABELS_FILENAME,
-    MODEL_DIR,
     MODELS_DIR,
 )
 
@@ -157,8 +156,8 @@ def main() -> None:
 
     report = evaluate(model, eval_rows)
 
-    MODEL_DIR.mkdir(parents=True, exist_ok=True)
-    model.save_pretrained(str(MODEL_DIR))
+    model_dir.mkdir(parents=True, exist_ok=True)
+    model.save_pretrained(str(model_dir))
 
     (model_dir / LABELS_FILENAME).write_text(
         json.dumps(

@@ -1,0 +1,122 @@
+{
+  "n_examples": 139,
+  "thresholds": {
+    "0.3": {
+      "micro_f1": 0.9105263157894737,
+      "macro_f1": 0.9267272542814339,
+      "exact_match": 0.7841726618705036
+    },
+    "0.4": {
+      "micro_f1": 0.8698060941828255,
+      "macro_f1": 0.8936818118242267,
+      "exact_match": 0.7482014388489209
+    },
+    "0.5": {
+      "micro_f1": 0.8235294117647058,
+      "macro_f1": 0.8651772198333307,
+      "exact_match": 0.7194244604316546
+    },
+    "0.6": {
+      "micro_f1": 0.7934426229508197,
+      "macro_f1": 0.820061826783203,
+      "exact_match": 0.7266187050359713
+    },
+    "0.7": {
+      "micro_f1": 0.7188612099644128,
+      "macro_f1": 0.7643196309862976,
+      "exact_match": 0.6474820143884892
+    }
+  },
+  "per_label_at_decision_threshold": {
+    "confirm": {
+      "precision": 0.8571428571428571,
+      "recall": 0.8571428571428571,
+      "f1": 0.8571428571428571,
+      "support": 7
+    },
+    "deny": {
+      "precision": 1.0,
+      "recall": 0.875,
+      "f1": 0.9333333333333333,
+      "support": 8
+    },
+    "supply_guest_name": {
+      "precision": 0.9615384615384616,
+      "recall": 1.0,
+      "f1": 0.9803921568627451,
+      "support": 25
+    },
+    "supply_arrival_date": {
+      "precision": 0.6764705882352942,
+      "recall": 1.0,
+      "f1": 0.8070175438596491,
+      "support": 23
+    },
+    "supply_departure_date": {
+      "precision": 0.6153846153846154,
+      "recall": 0.7272727272727273,
+      "f1": 0.6666666666666666,
+      "support": 22
+    },
+    "supply_guest_count": {
+      "precision": 1.0,
+      "recall": 0.7894736842105263,
+      "f1": 0.8823529411764706,
+      "support": 19
+    },
+    "supply_suite_category": {
+      "precision": 1.0,
+      "recall": 0.7647058823529411,
+      "f1": 0.8666666666666667,
+      "support": 17
+    },
+    "request_information_guest_name": {
+      "precision": 1.0,
+      "recall": 0.8571428571428571,
+      "f1": 0.9230769230769231,
+      "support": 7
+    },
+    "request_information_arrival_date": {
+      "precision": 1.0,
+      "recall": 0.8571428571428571,
+      "f1": 0.9230769230769231,
+      "support": 7
+    },
+    "request_information_departure_date": {
+      "precision": 1.0,
+      "recall": 0.8571428571428571,
+      "f1": 0.9230769230769231,
+      "support": 7
+    },
+    "request_information_guest_count": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 7
+    },
+    "request_information_suite_category": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 8
+    },
+    "out_of_scope": {
+      "precision": 0.9,
+      "recall": 0.9,
+      "f1": 0.9,
+      "support": 10
+    },
+    "restart_conversation": {
+      "precision": 1.0,
+      "recall": 0.8333333333333334,
+      "f1": 0.9090909090909091,
+      "support": 6
+    },
+    "cancel_conversation": {
+      "precision": 0.8333333333333334,
+      "recall": 0.8333333333333334,
+      "f1": 0.8333333333333334,
+      "support": 6
+    }
+  }
+}
