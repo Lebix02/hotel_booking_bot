@@ -58,19 +58,21 @@
 {"text": "Standard Suite", "labels": ["supply_suite_category"]}
 {"text": "I choose the cheapest option, the standard suite.", "labels": ["supply_suite_category"]}
 // supply combination name and dates
-{"text": "Hi, Daniel here Daniel Fuchs. My arrival day will be 13.04.2027", "labels": ["supply_guest_name", "supply_arrival_date"]}
-{"text": "My full name is Katarina Novak and we would like to check out on 25.05.2027 around noon", "labels": ["supply_guest_name", "supply_departure_date"]}
-{"text": "Under the name Henrik Strand. I arrive on 02.10.2027 and depart on 05.10.2027.", "labels": ["supply_guest_name", "supply_arrival_date", "supply_departure_date"]}
-{"text": "you can call me Yusuf Aydin and my prefered dates are 19.02.2027 until 25.02.2027.", "labels": ["supply_guest_name", "supply_arrival_date", "supply_departure_date"]}
+{"text": "Hi, Bond here, James Bond. My arrival day should be the 16.08.2027", "labels": ["supply_guest_name", "supply_arrival_date"]}
+{"text": "My full name is Melissa Dadalus and I would like to depart on 29.02.2027 around lunch time", "labels": ["supply_guest_name", "supply_departure_date"]}
+{"text": "Reservation under the name Ben Kenobi. I arrive on 06.10.2027 and leave on 01.11.2027.", "labels": ["supply_guest_name", "supply_arrival_date", "supply_departure_date"]}
+{"text": "Please can call me Mohamed Alahaa, my preferred dates are 02.08.2027 till 28.08.2027.", "labels": ["supply_guest_name", "supply_arrival_date", "supply_departure_date"]}
 // supply combination name and guest count
-{"text": "It is Ahmed Hassan, four of us are coming.", "labels": ["supply_guest_name", "supply_guest_count"]}
-{"text": "Name on the reservation: Ruth Ziegler. The guest count is two.", "labels": ["supply_guest_name", "supply_guest_count"]}
+{"text": "It is Ahmed Hissuah, four of us are traveling.", "labels": ["supply_guest_name", "supply_guest_count"]}
+{"text": "Name on the reservation: Bigi Baumeister. The guest count is three.", "labels": ["supply_guest_name", "supply_guest_count"]}
 // supply combination name and suite category
-{"text": "Use the name Benedikt Sauer, I'd go for the family suite!", "labels": ["supply_guest_name", "supply_suite_category"]}
-{"text": "I'm called Lotte and we're celebrating, so the honeymoon suite please.", "labels": ["supply_guest_name", "supply_suite_category"]}
+{"text": "Use the name Tom Ford, I want to go for the honeymoon suite!", "labels": ["supply_guest_name", "supply_suite_category"]}
+{"text": "I'm called Lisa and I am celebrating, book the honeymoon suite please.", "labels": ["supply_guest_name", "supply_suite_category"]}
 // supply full information
-{"text": "Hi, please reserve under the name Thomas Dietmer for two guests. I want to stay from 02.02.2027 till 03.02.2027 in a standard suite.", "labels": ["supply_guest_name", "supply_arrival_date", "supply_departure_date", "supply_guest_count", "supply_suite_category"]}
-{"text": "I am Vanessa Engel, arriving 05.04.2027 and leaving 07.05.2027. I will travel alone, so please reserve a standard suite for one person..", "labels": ["supply_guest_name", "supply_arrival_date", "supply_departure_date", "supply_guest_count", "supply_suite_category"]}
+{"text": "Hi, please reserve under the name Kai Dietmer for two guests. I want to stay from 02.02.2027 till 03.02.2027 in a standard suite.", "labels": ["supply_guest_name", "supply_arrival_date", "supply_departure_date", "supply_guest_count", "supply_suite_category"]}
+{"text": "I am Vanessa Engel, arriving 05.04.2027 and leaving 07.05.2027. I will travel alone, so please reserve a standard suite for one person.", "labels": ["supply_guest_name", "supply_arrival_date", "supply_departure_date", "supply_guest_count", "supply_suite_category"]}
+{"text": "I want to stay with you 03.03.2027 until 05.03.2027 in a honeymoon suite wiht 2 people. Reserve for Megan Fox.", "labels": ["supply_guest_name", "supply_arrival_date", "supply_departure_date", "supply_guest_count", "supply_suite_category"]}
+{"text": "Please book a standard suite for two guests. Me, Anna Ralph, and my best friedn will arrive 16.06.2027 and leave 07.08.2027", "labels": ["supply_guest_name", "supply_arrival_date", "supply_departure_date", "supply_guest_count", "supply_suite_category"]}
 // request information guest name
 {"text": "Do you need my full name?", "labels": ["request_information_guest_name"]}
 {"text": "Is the guest name case sensitive?", "labels": ["request_information_guest_name"]}
@@ -138,7 +140,7 @@
 {"text": "Leaving 30.08.2027, and we are four", "labels": ["supply_guest_count", "supply_departure_date"]}
 {"text": "Lukas Brandt, 03.11.2027 to 30.11.2027", "labels": ["supply_guest_name", "supply_arrival_date", "supply_departure_date"]}
 // combination: supply plus question
-{"text": "I'm arriving on 15.03.2027. What is the latest date I can leave?.", "labels": ["supply_arrival_date", "request_information_departure_date"]}
+{"text": "I'm arriving on 15.03.2027. What is the latest date I can leave?", "labels": ["supply_arrival_date", "request_information_departure_date"]}
 {"text": "We are two guests. Which suite do you recommend?", "labels": ["supply_guest_count", "request_information_suite_category"]}
 {"text": "My name is Eva Kraus. Why do you need it?", "labels": ["supply_guest_name", "request_information_guest_name"]}
 {"text": "Departure date is 11.12.2026. How do I enter the arrival date.", "labels": ["supply_departure_date", "request_information_arrival_date"]}

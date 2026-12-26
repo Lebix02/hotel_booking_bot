@@ -425,7 +425,7 @@
 {"text": "The reservation is for Lisa. I will stay with my brother, so two guests.", "labels": ["supply_guest_name", "supply_guest_count"]}
 {"text": "Good evening, I am Stefan Keller. We are two people, me and my wife.", "labels": ["supply_guest_name", "supply_guest_count"]}
 {"text": "This is Nadine Hartmann speaking. We are a family of three.", "labels": ["supply_guest_name", "supply_guest_count"]}
-{"text": "I go by Felix Neumann and there will be two persons staying..", "labels": ["supply_guest_name", "supply_guest_count"]}
+{"text": "I go by Felix Neumann and there will be two persons staying.", "labels": ["supply_guest_name", "supply_guest_count"]}
 {"text": "The booking should be in the name of Claudia Zimmer. I will be traveling alone.", "labels": ["supply_guest_name", "supply_guest_count"]}
 // supply guest name and suite category
 {"text": "I'm Nils Haas and I would like the standard suite!", "labels": ["supply_guest_name", "supply_suite_category"]}
