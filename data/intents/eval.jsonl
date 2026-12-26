@@ -57,6 +57,20 @@
 {"text": "Could we have the honeymoon suite?", "labels": ["supply_suite_category"]}
 {"text": "Standard Suite", "labels": ["supply_suite_category"]}
 {"text": "I choose the cheapest option, the standard suite.", "labels": ["supply_suite_category"]}
+// supply combination name and dates
+{"text": "Hi, Daniel here Daniel Fuchs. My arrival day will be 13.04.2027", "labels": ["supply_guest_name", "supply_arrival_date"]}
+{"text": "My full name is Katarina Novak and we would like to check out on 25.05.2027 around noon", "labels": ["supply_guest_name", "supply_departure_date"]}
+{"text": "Under the name Henrik Strand. I arrive on 02.10.2027 and depart on 05.10.2027.", "labels": ["supply_guest_name", "supply_arrival_date", "supply_departure_date"]}
+{"text": "you can call me Yusuf Aydin and my prefered dates are 19.02.2027 until 25.02.2027.", "labels": ["supply_guest_name", "supply_arrival_date", "supply_departure_date"]}
+// supply combination name and guest count
+{"text": "It is Ahmed Hassan, four of us are coming.", "labels": ["supply_guest_name", "supply_guest_count"]}
+{"text": "Name on the reservation: Ruth Ziegler. The guest count is two.", "labels": ["supply_guest_name", "supply_guest_count"]}
+// supply combination name and suite category
+{"text": "Use the name Benedikt Sauer, I'd go for the family suite!", "labels": ["supply_guest_name", "supply_suite_category"]}
+{"text": "I'm called Lotte and we're celebrating, so the honeymoon suite please.", "labels": ["supply_guest_name", "supply_suite_category"]}
+// supply full information
+{"text": "Hi, please reserve under the name Thomas Dietmer for two guests. I want to stay from 02.02.2027 till 03.02.2027 in a standard suite.", "labels": ["supply_guest_name", "supply_arrival_date", "supply_departure_date", "supply_guest_count", "supply_suite_category"]}
+{"text": "I am Vanessa Engel, arriving 05.04.2027 and leaving 07.05.2027. I will travel alone, so please reserve a standard suite for one person..", "labels": ["supply_guest_name", "supply_arrival_date", "supply_departure_date", "supply_guest_count", "supply_suite_category"]}
 // request information guest name
 {"text": "Do you need my full name?", "labels": ["request_information_guest_name"]}
 {"text": "Is the guest name case sensitive?", "labels": ["request_information_guest_name"]}

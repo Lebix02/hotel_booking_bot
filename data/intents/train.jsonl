@@ -461,15 +461,24 @@
 // supply short control plus suplly
 {"text": "No, three guests.", "labels": ["deny", "supply_guest_count"]}
 {"text": "No, honeymoon suite.", "labels": ["deny", "supply_suite_category"]}
-{"text": "Wrong, the family suite", "labels": ["deny", "supply_suite_category"]}
+{"text": "Wrong, the family suite please", "labels": ["deny", "supply_suite_category"]}
 {"text": "No, my name is Hanna Berg", "labels": ["deny", "supply_guest_name"]}
 {"text": "No, arrival is 09.07.2027", "labels": ["deny", "supply_arrival_date"]}
-{"text": "No, I leave on 12.07.2027", "labels": ["deny", "supply_arrival_date"]}
+{"text": "No, I leave on 12.07.2027", "labels": ["deny", "supply_departure_date"]}
 {"text": "Yes, and two guests.", "labels": ["confirm", "supply_guest_count"]}
 {"text": "Yes, and arrival on 05.06.2027.", "labels": ["confirm", "supply_arrival_date"]}
 {"text": "Correct, the standard suite.", "labels": ["confirm", "supply_suite_category"]}
 {"text": "Yes, departure is 15.06.2027.", "labels": ["confirm", "supply_departure_date"]}
 {"text": "Yes, one more thing: we are four.", "labels": ["confirm", "supply_guest_count"]}
+// full supply
+{"text": "Hello, I'm Helga Hufflepuff. I would like to arrive on the 13.02.2027 and leave on the 25.02.2026. I will be traveling with 3 people in total and want the family suite.", "labels": ["supply_guest_name", "supply_arrival_date", "supply_departure_date", "supply_guest_count", "supply_suite_category"]}
+{"text": "Please reserve a family suite for four people under the name Albus Müller. We will stay from 26.06.2026 till 27.06.2026.", "labels": ["supply_guest_name", "supply_arrival_date", "supply_departure_date", "supply_guest_count", "supply_suite_category"]}
+{"text": "My name is Sophie Indiana. We will arrive 01.01.2026 and depart 02.01.2026 with two guests. Please reserve the honeymoon suite.", "labels": ["supply_guest_name", "supply_arrival_date", "supply_departure_date", "supply_guest_count", "supply_suite_category"]}
+{"text": "Good evning please book a standard suite for one person. Use the name Peter Maffay for the reservation. I will stay with you from 30.05.2026 till 04.06.2026.", "labels": ["supply_guest_name", "supply_arrival_date", "supply_departure_date", "supply_guest_count", "supply_suite_category"]}
+{"text": "The booking is for Nadine Vogt. We will arrive on 04.07.2026 with 2 persons and leave on 07.07.2026. We would like the honeymoon suite, please", "labels": ["supply_guest_name", "supply_arrival_date", "supply_departure_date", "supply_guest_count", "supply_suite_category"]}
+{"text": "Please note the following: Guest name: Lukas Weber, arrival date: 08.08.2027, departure date: 09.10.2027, four 4 guests and the family suite.", "labels": ["supply_guest_name", "supply_arrival_date", "supply_departure_date", "supply_guest_count", "supply_suite_category"]}
+{"text": "These are my information: I am Gabi Marg, arriving 23.01.2027, leaving 25.01.2027, traveling with 2 guests. Please reserve a standard suite.", "labels": ["supply_guest_name", "supply_arrival_date", "supply_departure_date", "supply_guest_count", "supply_suite_category"]}
+{"text": "The reservation is for Hanna Montana. I will stay with you with 3 guests in total. We would like to reserve a family suite from 10.11.2027 until 10.12.2027", "labels": ["supply_guest_name", "supply_arrival_date", "supply_departure_date", "supply_guest_count", "supply_suite_category"]}
 //
 // out of scope
 //
@@ -491,7 +500,6 @@
 {"text": "Who built you?", "labels": ["out_of_scope"]}
 {"text": "Hello!", "labels": ["out_of_scope"]}
 {"text": "Good morning.", "labels": ["out_of_scope"]}
-{"text": "Thank you very much.", "labels": ["out_of_scope"]}
 {"text": "How are you today.", "labels": ["out_of_scope"]}
 {"text": "Nice to meet you.", "labels": ["out_of_scope"]}
 {"text": "I don't want to give my name.", "labels": ["out_of_scope"]}
