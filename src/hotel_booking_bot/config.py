@@ -7,9 +7,11 @@ from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 DATA_DIR = PROJECT_ROOT / "data" / "intents"
-MODEL_DIR = PROJECT_ROOT / "models" / "setfit_v1"
+MODELS_DIR = PROJECT_ROOT / "models"
+DEFAULT_MODEL_NAME = "setfit_v1"
+MODEL_DIR = MODELS_DIR / DEFAULT_MODEL_NAME
 LABELS_FILENAME = "labels.json"
-DECISION_THRESHOLD = 0.5
+DECISION_THRESHOLD = 0.4
 
 type BookingField = Literal[
     "guest_name",

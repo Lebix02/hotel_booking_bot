@@ -6,6 +6,7 @@ from __future__ import annotations
 import json
 from collections import Counter
 from pathlib import Path
+import argparse
 
 import numpy as np
 import setfit
@@ -19,6 +20,7 @@ from hotel_booking_bot.config import (
     DECISION_THRESHOLD,
     LABELS_FILENAME,
     MODEL_DIR,
+    MODELS_DIR,
 )
 
 BASE_MODEL = "BAAI/bge-small-en-v1.5" 
@@ -30,6 +32,12 @@ EVAL_FILE = DATA_DIR / "eval.jsonl"
 SWEEP_THRESHOLDS = (0.3, 0.4, 0.5, 0.6, 0.7)
 
 LABEL_INDEX = {label: i for i, label in enumerate(CLASSIFIER_LABELS)}
+
+def parse_args():
+    p = argparse.ArgumentParser()
+    p.add_argument("--name", required=True, help="e.g. setfit_v2")
+    return p.parse_args()
+
 
 def to_vector(labels: list[str]) -> list[int]:
     unknown = set(labels) - LABEL_INDEX.keys()
@@ -120,6 +128,12 @@ def evaluate(model: SetFitModel, rows: list[dict]) -> dict:
     return report
 
 def main() -> None:
+    args = parse_args()
+    model_dir = MODELS_DIR / args.name
+    if model_dir.exists() and any(model_dir.iterdir()):
+        raise SystemExit(f"{model_dir} already exists! Choose a new name!")
+    
+
     train_rows = load_jsonl(TRAIN_FILE)
     eval_rows = load_jsonl(EVAL_FILE)
     check_split_overalp(train_rows, eval_rows)
@@ -146,7 +160,7 @@ def main() -> None:
     MODEL_DIR.mkdir(parents=True, exist_ok=True)
     model.save_pretrained(str(MODEL_DIR))
 
-    (MODEL_DIR / LABELS_FILENAME).write_text(
+    (model_dir / LABELS_FILENAME).write_text(
         json.dumps(
             {
                 "labels": list(CLASSIFIER_LABELS),
@@ -163,12 +177,12 @@ def main() -> None:
         ),
         encoding="utf-8",
     )
-    (MODEL_DIR / "eval_report.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
+    (model_dir / "eval_report.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
 
     print("\nThreshold sweep:")
     for threshold, metrics in report["thresholds"].items():
         print(f"  {threshold}: {metrics}")
-    print(f"\nSaved model to {MODEL_DIR}")
+    print(f"\nSaved model to {model_dir}")
     
     
 if __name__ == "__main__":
